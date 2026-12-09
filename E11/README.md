@@ -1,7 +1,7 @@
 # E11 因子分析
 
 
-## E11_01 因子分析
+## E11_00 因子分析
 - 提出：なし
 
 ```Python
@@ -20,19 +20,29 @@ from sklearn.decomposition import FactorAnalysis
 
 `components_` の形状は `(因子数, 特徴量数)` です．特徴量を行，因子を列にした因子負荷量として見るには，`components_.T` を使います．
 
-他の因子回転を行う場合は，`factor_analyzer`パッケージのFactorAnalyzerクラスを使用します．
-```Python
-from factor_analyzer import FactorAnalyzer
-```
-rotation='varimax'のように，回転方法を指定できます．他に，'promax'や'oblimin'などがあります
+[E11_00 fa.ipynb](mva_2026_E11_00_fa.ipynb) を実行して，データそのままの場合と，データを標準化した場合の因子分析の結果を観察しよう．それぞれの場合について，バリマックス回転を行った場合の因子負荷量を観察しよう．
 
-FactorAnalyzerクラスの`use_corr_matrix=True`とすると，元のデータ`df`でなく，共分散行列や相関行列を読み込んで計算することが可能になります．
-
-
-[E11_01 fa.ipynb](mva_2026_E11_01_fa.ipynb) を実行して，データそのままの場合と，データを標準化した場合の因子分析の結果を観察しよう．それぞれの場合について，バリマックス回転を行った場合の因子負荷量を観察しよう．
+## E11_01 欠番
 
 ## E11_02 因子分析の適用例
 - 提出：Moodle
 - 期限：2026-12-16 水13:30
 
-E10_02 のデータに対して，そのまま，および，標準化したデータの因子分析を，因子数$m=2$で行おう．
+各自のE10_02 のデータに対して，標準化して．因子分析を$m=2$で行おう．
+因子空間の回転を，
+- 回転なし
+- 'varimax'
+- 'quartimax'
+の3種類で行い，因子負荷量を図示しよう．
+
+
+## E11_03 FactorAnalysis クラスと様々な因子回転
+FactorAnalysis クラスの `fit` メソッドは，データを与えると，因子負荷量行列（成分行列）を計算します．
+
+斜交回転を含む他の因子回転を行う場合は，`factor_analyzer`パッケージのFactorAnalyzerクラスを使用します．
+```Python
+from factor_analyzer import FactorAnalyzer
+```
+`rotation='varimax'`のように，回転方法を指定できます．他に，'promax'や'oblimin'などがあります
+
+FactorAnalyzerクラスの`use_corr_matrix=True`とすると，元のデータ`df`でなく，共分散行列や相関行列を読み込んで計算することが可能になります．
