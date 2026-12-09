@@ -22,13 +22,19 @@ from sklearn.decomposition import FactorAnalysis
 
 [E11_00 fa.ipynb](mva_2026_E11_00_fa.ipynb) を実行して，データそのままの場合と，データを標準化した場合の因子分析の結果を観察しよう．それぞれの場合について，バリマックス回転を行った場合の因子負荷量を観察しよう．
 
-## E11_01 欠番
+## E11_01 主成分分析の適用例
+- 提出：Moodle
+- 期限：2026-12-16 水13:30
+
+[E10_01_pca.ipynb](./../E10/mva_2026_E10_01_pca.ipynb)を参考にして
+E11_01の各自のデータに対して，標準化して．主成分分析を$m=2$で行おう．
 
 ## E11_02 因子分析の適用例
 - 提出：Moodle
 - 期限：2026-12-16 水13:30
 
-各自のE10_02 のデータに対して，標準化して．因子分析を$m=2$で行おう．
+[E11_00 fa.ipynb](mva_2026_E11_00_fa.ipynb) を参考にして
+E11_02の各自のデータに対して，標準化して．因子分析を$m=2$で行おう．
 因子空間の回転を，
 - 回転なし
 - 'varimax'
@@ -37,6 +43,8 @@ from sklearn.decomposition import FactorAnalysis
 
 
 ## E11_03 FactorAnalysis クラスと様々な因子回転
+- 提出：なし
+
 FactorAnalysis クラスの `fit` メソッドは，データを与えると，因子負荷量行列（成分行列）を計算します．
 
 斜交回転を含む他の因子回転を行う場合は，`factor_analyzer`パッケージのFactorAnalyzerクラスを使用します．
