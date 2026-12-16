@@ -27,5 +27,5 @@
 - 提出：2026-10-07水13:30まで
 - Moodleに`.ipynb`ファイルをアップロード
 
-[mva_2026_E01_04_sampling](mva_E01_04_sampling.ipynb) を実行して，scipyとpandasによる，NumPy の標本抽出の仕方を理解してください．
+[mva_2026_E01_04_sampling](mva_2026_E01_04_sampling.ipynb) を実行して，scipyとpandasによる，NumPy の標本抽出の仕方を理解してください．
 
