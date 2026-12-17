@@ -9,7 +9,8 @@
 - 提出：Moodle
 - 締切：2026-12-23水13:30
 
-- [気象庁の各種データのサイト](https://www.jma.go.jp/jma/menu/menureport.html)から，自分の卒業した高等学校に近い地点（ただし大津市を除く．また，高等学校を推測されるのを避けたい場合は，大津市以外の任意の地点）の，10年間の毎日の平均気温のデータを，CSV形式でダウンロードしてください．
+- [気象庁の各種データのサイト](https://www.jma.go.jp/jma/menu/menureport.html)の[ページ](https://www.data.jma.go.jp/risk/obsdl/)
+から，自分の卒業した高等学校に近い地点（ただし大津市を除く．また，高等学校を推測されるのを避けたい場合は，大津市以外の任意の地点）の，10年間の毎日の平均気温のデータを，CSV形式でダウンロードしてください．
 - ダウンロードしたCSVファイルを，ExcelやVisual Studio Codeを使って，次の形に整形します．
 ```csv
 date,temperature 
