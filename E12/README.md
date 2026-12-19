@@ -30,4 +30,4 @@ date,temperature
 ## E12_03
 - 提出：なし
 
-[E12_02_dft.ipynb](mva_2026_E12_02_dft.ipynb)は離散フーリエ変換の説明です．
+[E12_03_dft.ipynb](mva_2026_E12_03_dft.ipynb)は離散フーリエ変換の説明です．
